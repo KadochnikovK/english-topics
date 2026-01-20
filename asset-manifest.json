@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/english-topics/static/css/main.f5974789.css",
+    "main.js": "/english-topics/static/js/main.b3f18b97.js",
+    "index.html": "/english-topics/index.html",
+    "main.f5974789.css.map": "/english-topics/static/css/main.f5974789.css.map",
+    "main.b3f18b97.js.map": "/english-topics/static/js/main.b3f18b97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f5974789.css",
+    "static/js/main.b3f18b97.js"
+  ]
+}
